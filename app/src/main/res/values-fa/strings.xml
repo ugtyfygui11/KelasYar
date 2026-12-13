@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کلاس یار</string>
+    <string name="tagline">کلاس آنلاین را سر ساعت باز می‌کند و وارد می‌شود.</string>
+    <string name="version_fmt">نسخه %1$s</string>
+    <string name="telegram">تلگرام</string>
+    <string name="youtube">یوتیوب</string>
+
+    <string name="add_class">افزودن کلاس</string>
+    <string name="no_classes">هنوز کلاسی نداری</string>
+    <string name="no_classes_hint">لینک و ساعت کلاس را بده؛ کلاس یار آن را باز می‌کند و وارد می‌شود.</string>
+    <string name="open_now">باز کردن همین حالا</string>
+    <string name="edit">ویرایش</string>
+    <string name="delete">حذف</string>
+    <string name="delete_confirm">«%1$s» حذف شود؟</string>
+    <string name="yes">بله</string>
+    <string name="cancel">انصراف</string>
+    <string name="next_at">بعدی: %1$s</string>
+    <string name="to">تا</string>
+
+    <string name="setup_title">برای اینکه کلاس‌ها سر ساعت باز شوند</string>
+    <string name="setup_notif">اجازه‌ی اعلان</string>
+    <string name="setup_battery">برداشتن محدودیت باتری برای کلاس یار</string>
+    <string name="setup_fsi">اجازه‌ی هشدار تمام‌صفحه</string>
+    <string name="setup_fix">اصلاح</string>
+    <string name="setup_note">در گوشی‌های شیائومی، هوآوی، اوپو، ویوو و سامسونگ در تنظیمات برنامه، «شروع خودکار» و «باتری بدون محدودیت» را هم روشن کن.</string>
+    <string name="setup_open_settings">باز کردن تنظیمات برنامه</string>
+
+    <string name="new_class">کلاس جدید</string>
+    <string name="edit_class">ویرایش کلاس</string>
+    <string name="f_name">نام درس</string>
+    <string name="f_url">لینک کلاس</string>
+    <string name="f_days">روزها</string>
+    <string name="f_start">ساعت شروع</string>
+    <string name="f_end">ساعت پایان (اختیاری)</string>
+    <string name="f_not_set">تعیین نشده</string>
+    <string name="f_lead">باز شدن</string>
+    <string name="f_nid">کد ملی (اختیاری)</string>
+    <string name="f_nid_all">استفاده برای همه‌ی کلاس‌ها (کلاس‌های تازه هم)</string>
+    <string name="f_retry">ورود سریع: اگر وارد نشدم، هر ثانیه تلاش کن</string>
+    <string name="f_advanced">پیشرفته (فقط اگر ورود کار نکرد)</string>
+    <string name="f_idsel">سلکتور کادر کد ملی</string>
+    <string name="f_btnsel">سلکتور دکمه‌ی ورود</string>
+    <string name="save">ذخیره</string>
+    <string name="clear">پاک کردن</string>
+    <string name="e_name">نام درس را بنویس.</string>
+    <string name="e_url">لینک باید با http یا https شروع شود.</string>
+    <string name="e_days">حداقل یک روز انتخاب کن.</string>
+    <string name="e_start">ساعت شروع را انتخاب کن.</string>
+    <string name="e_nid">کد ملی باید ۱۰ رقم باشد.</string>
+    <string-array name="lead_options">
+        <item>سر ساعت</item>
+        <item>۲ دقیقه زودتر</item>
+        <item>۵ دقیقه زودتر</item>
+        <item>۱۰ دقیقه زودتر</item>
+    </string-array>
+    <string name="day_sat">ش</string>
+    <string name="day_sun">ی</string>
+    <string name="day_mon">د</string>
+    <string name="day_tue">س</string>
+    <string name="day_wed">چ</string>
+    <string name="day_thu">پ</string>
+    <string name="day_fri">ج</string>
+
+    <string name="login_trying">در حال تلاش برای ورود… تلاش %1$d</string>
+    <string name="login_every">هر ۱ ثانیه یک تلاش</string>
+    <string name="login_cancel">انصراف</string>
+    <string name="login_stopped">تلاش برای ورود متوقف شد.</string>
+    <string name="login_again">دوباره تلاش کن</string>
+    <string name="login_ok">وارد شدی ✓</string>
+    <string name="login_timeout">بعد از %1$d تلاش هنوز وارد نشدی.</string>
+    <string name="timer_left">تا پایان: %1$s</string>
+    <string name="close">بستن</string>
+
+    <string name="channel_name">یادآور کلاس</string>
+    <string name="notif_title">کلاس %1$s شروع می‌شود</string>
+    <string name="notif_text">برای باز کردن کلاس لمس کن</string>
+</resources>
